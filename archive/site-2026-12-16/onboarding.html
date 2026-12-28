@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F3F4EF">
+  <meta name="robots" content="noindex">
+  <title>J. Tell us what you’re looking for</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318214F'/%3E%3Ctext x='19' y='47' font-family='Arial' font-weight='900' font-size='40' fill='%23F3F4EF'%3EJ%3C/text%3E%3Crect x='42' y='38' width='9' height='9' fill='%23F4E43A'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app page-ob">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav is-scrolled">
+    <div class="wrap nav__inner">
+      <a class="logo" href="index.html" aria-label="J. home" translate="no">J<span>.</span></a>
+      <div class="nav__actions">
+        <a class="nav__login" href="login.html" id="obLogin">Log in</a>
+        <a class="btn btn--line btn--sm" href="app.html#profile" id="obExit" hidden>Back to dashboard</a>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <main id="main" class="wrap app__main ob">
+    <form id="obForm" novalidate>
+      <p class="flow__count" id="obCount"></p>
+      <h1 id="obTitle" tabindex="-1"></h1>
+      <p class="ob__intro" id="obIntro"></p>
+      <div id="obQuestions"></div>
+      <p class="field__err ob__err" id="obErr" aria-live="polite"></p>
+      <div class="flow__actions ob__actions">
+        <button class="btn btn--line btn--lg" type="button" id="obBack">Back</button>
+        <button class="btn btn--ink btn--lg" type="submit" id="obNext">Continue</button>
+      </div>
+      <p class="flow__note" id="obSaved">Your answers save as you go. About 6 minutes in total.</p>
+    </form>
+
+    <datalist id="companyList"></datalist>
+
+    <section class="flow flow--loading" id="obLoading" hidden aria-live="polite">
+      <div class="spinner" aria-hidden="true"></div>
+      <h1 id="obLoadingText" tabindex="-1">Checking jobs against your answers…</h1>
+    </section>
+  </main>
+
+  <script src="jobs-data.js"></script>
+  <script src="api.js"></script>
+  <script src="auth.js"></script>
+  <script src="onboarding.js"></script>
+</body>
+</html>

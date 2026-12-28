@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F3F4EF">
+  <title>J. We apply. You pick up the HR calls.</title>
+  <meta name="description" content="Answer questions about the job you want. We filter thousands of listings, tailor your resume for each match, and apply. A real person checks every application.">
+  <meta property="og:title" content="J. We apply. You pick up the HR calls.">
+  <meta property="og:description" content="Answer questions about the job you want and see which jobs actually fit. Free, no card needed.">
+  <meta property="og:type" content="website">
+  <!-- TODO: og:image (1200×630, the shortlist sheet) once we have a domain. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318214F'/%3E%3Ctext x='19' y='47' font-family='Arial' font-weight='900' font-size='40' fill='%23F3F4EF'%3EJ%3C/text%3E%3Crect x='42' y='38' width='9' height='9' fill='%23F4E43A'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="logo" href="#top" aria-label="J. home" translate="no">J<span>.</span></a>
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#faq">Questions</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__login" href="login.html" data-signed-in-text="My dashboard" data-signed-in-href="app.html">Log in</a>
+        <a class="btn btn--ink btn--sm nav__cta" href="onboarding.html"><span class="nav__cta-long">Get started free</span><span class="nav__cta-short">Get started</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1>We apply. You pick up the HR calls.</h1>
+          <p class="hero__lede">We find jobs that fit, tailor your resume for each one, and apply. A real person checks every application.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--ink btn--lg" href="onboarding.html" data-signed-in-text="Open my dashboard" data-signed-in-href="app.html">Find jobs that fit me</a>
+            <a class="btn btn--line btn--lg" href="#plans">See plans</a>
+          </div>
+          <p class="hero__hint">Free. No card. About 6 minutes of questions.</p>
+
+          <div class="startas">
+            <p class="startas__label" id="startAs">I’m</p>
+            <ul class="startas__list" aria-labelledby="startAs">
+              <li><a href="onboarding.html?stage=fresher">a fresher</a></li>
+              <li><a href="onboarding.html?stage=between">between jobs</a></li>
+              <li><a href="onboarding.html?stage=employed">switching jobs</a></li>
+              <li><a href="onboarding.html?stage=change">changing fields</a></li>
+              <li><a href="onboarding.html?stage=returning">back after a break</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero__stage" role="img" aria-label="Example: a company shortlist with your name highlighted, and an incoming call from HR">
+          <div class="sheet" aria-hidden="true">
+            <div class="sheet__head">
+              <p class="sheet__org">Kestrel Fintech Pvt. Ltd., Bengaluru</p>
+              <p class="sheet__title">SHORTLISTED CANDIDATES</p>
+              <p class="sheet__role">Frontend Developer, 0 to 2 years. HR round.</p>
+            </div>
+            <table class="sheet__table">
+              <thead>
+                <tr><th>S.No.</th><th>Name</th><th>Exp.</th><th>HR call</th></tr>
+              </thead>
+              <tbody>
+                <tr style="--i:0"><td>1</td><td>Aditi Rao</td><td>2 yrs</td><td>Mon, 11 am</td></tr>
+                <tr style="--i:1"><td>2</td><td>Rahul Verma</td><td>Fresher</td><td>Mon, 2 pm</td></tr>
+                <tr style="--i:2" class="is-you"><td>3</td><td><span class="mark">You</span></td><td>1 yr</td><td>Tue, 10 am</td></tr>
+                <tr style="--i:3"><td>4</td><td>Sana Khan</td><td>2 yrs</td><td>Tue, 3 pm</td></tr>
+                <tr style="--i:4"><td>5</td><td>Imran Sheikh</td><td>Fresher</td><td>Wed, 11 am</td></tr>
+              </tbody>
+            </table>
+            <div class="stamp">Shortlisted</div>
+            <p class="sheet__note">Example only. Company and names are made up.</p>
+          </div>
+
+          <div class="call" aria-hidden="true">
+            <span class="call__ring">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+            </span>
+            <span class="call__text">
+              <span class="call__label">Incoming call</span>
+              <span class="call__who">HR, Kestrel Fintech</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESUME DEMO -->
+    <section class="resume band-w" id="resume">
+      <div class="wrap resume__grid">
+        <div class="resume__copy">
+          <h2>One resume can’t fit every job. Yours won’t have to.</h2>
+          <p>Same experience, rewritten for each job.</p>
+          <p class="resume__honest">Every number comes from your answers. Nothing is made up.</p>
+        </div>
+
+        <div class="resume__demo">
+          <div class="seg" role="tablist" aria-label="Resume version">
+            <button type="button" role="tab" id="rv-orig" aria-controls="rp-orig" aria-selected="true">Original</button>
+            <button type="button" role="tab" id="rv-pa" aria-controls="rp-pa" aria-selected="false" tabindex="-1">Product Analyst</button>
+            <button type="button" role="tab" id="rv-lead" aria-controls="rp-lead" aria-selected="false" tabindex="-1">Support Team Lead</button>
+          </div>
+
+          <div class="cv">
+            <p class="cv__name">Riya Kapoor</p>
+            <p class="cv__job">Customer Support Executive, 2 years</p>
+
+            <div role="tabpanel" id="rp-orig" aria-labelledby="rv-orig" class="cv__panel" tabindex="0">
+              <ul>
+                <li>Handled customer support tickets for the app.</li>
+                <li>Worked with the product team on issues.</li>
+                <li>Made reports in Excel.</li>
+              </ul>
+              <p class="cv__verdict cv__verdict--bad">Has 2 of 9 things a Product Analyst job asks for</p>
+            </div>
+            <div role="tabpanel" id="rp-pa" aria-labelledby="rv-pa" class="cv__panel" tabindex="0" hidden>
+              <ul>
+                <li><mark>Analysed</mark> about <mark>400 tickets a month</mark> and found the <mark>top 5 repeat issues</mark> for the product team.</li>
+                <li>Built a <mark>weekly Excel report on complaint trends</mark> for product managers.</li>
+                <li>Helped <mark>test fixes</mark> and checked whether repeat tickets went down.</li>
+              </ul>
+              <p class="cv__verdict cv__verdict--good">Has 7 of 9 things a Product Analyst job asks for</p>
+            </div>
+            <div role="tabpanel" id="rp-lead" aria-labelledby="rv-lead" class="cv__panel" tabindex="0" hidden>
+              <ul>
+                <li><mark>Resolved</mark> about <mark>400 tickets a month</mark>, replying <mark>within 24 hours</mark>.</li>
+                <li><mark>Trained 3 new joiners</mark> on the ticket process.</li>
+                <li>Shared a <mark>weekly ticket-volume report</mark> with the team.</li>
+              </ul>
+              <p class="cv__verdict cv__verdict--good">Has 8 of 10 things a Support Team Lead job asks for</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how">
+      <div class="wrap how__grid">
+        <div>
+          <h2>How it works</h2>
+          <ol class="steps">
+            <li>
+              <h3>Tell us what you want</h3>
+              <p>About 30 quick questions on pay, cities, shifts and skills. Each answer filters your jobs.</p>
+            </li>
+            <li>
+              <h3>Approve your jobs</h3>
+              <p>Each match says why it fits. You choose what we apply to.</p>
+            </li>
+            <li>
+              <h3>We apply and track it</h3>
+              <p>Each application is tailored, checked by a person and listed in your dashboard.</p>
+            </li>
+          </ol>
+        </div>
+
+        <figure class="report" aria-label="Example weekly report">
+          <div class="report__top">
+            <span class="report__title">Weekly report</span>
+            <span class="report__date">Sunday</span>
+          </div>
+          <dl class="report__stats">
+            <div><dt>Applications sent</dt><dd>16</dd></div>
+            <div><dt>Checked by a person</dt><dd>16</dd></div>
+            <div><dt>Replies</dt><dd>3</dd></div>
+          </dl>
+          <p class="report__call"><strong>HR call</strong> Tuesday, 10 am with Kestrel Fintech</p>
+          <p class="report__next">15 jobs waiting for your approval</p>
+          <figcaption class="report__note">Example report. Your numbers will differ.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="plans band-w" id="plans">
+      <div class="wrap">
+        <h2>Plans</h2>
+
+        <div class="plans__grid">
+          <article class="plan plan--free">
+            <h3>Free check</h3>
+            <p class="plan__price"><span>₹0</span></p>
+            <ul>
+              <li>Your top 3 job matches</li>
+              <li>Why we skipped the rest</li>
+              <li>A skills check for your target role</li>
+            </ul>
+            <a class="btn btn--line" href="onboarding.html">Get started free</a>
+          </article>
+
+          <article class="plan">
+            <h3>Assist</h3>
+            <p class="plan__price"><span>₹499</span> /month</p>
+            <ul>
+              <li>All your job matches, daily</li>
+              <li>30 tailored resumes a month</li>
+              <li>One-click apply, after you approve</li>
+              <li>Every application in one list</li>
+            </ul>
+            <a class="btn btn--line" href="onboarding.html?plan=assist" data-plan="assist">Join the Assist list</a>
+          </article>
+
+          <article class="plan plan--auto">
+            <p class="plan__tag">Most hands-off</p>
+            <h3>Autopilot</h3>
+            <p class="plan__price"><span>₹2,499</span> /month</p>
+            <p class="plan__plus">Everything in Assist, plus:</p>
+            <ul>
+              <li>We apply to 10 to 20 jobs a week</li>
+              <li>A person checks each application</li>
+              <li>A weekly report</li>
+              <li>Interview prep with a mock HR call</li>
+            </ul>
+            <a class="btn btn--marker" href="onboarding.html?plan=autopilot" data-plan="autopilot">Join the Autopilot list</a>
+          </article>
+        </div>
+        <p class="plans__fine">Launch prices. Paid plans open with our first batch, and we’ll SMS you before we charge anything.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq__grid">
+        <h2>Questions</h2>
+        <div class="faq__list">
+          <details>
+            <summary>Do you guarantee a job?</summary>
+            <p>No. We apply to jobs that fit and help you prepare. The interview is yours.</p>
+          </details>
+          <details>
+            <summary>Do you need my LinkedIn or Naukri password?</summary>
+            <p>Never. We apply on company career pages. You log in to J. with your mobile number only.</p>
+          </details>
+          <details>
+            <summary>Will my current employer find out?</summary>
+            <p>We never apply to your current company or any company you ask us to avoid, and your profile isn’t public.</p>
+          </details>
+          <details>
+            <summary>Do you make things up on my resume?</summary>
+            <p>Never. We only reword what you tell us, and you approve every job before we apply.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final">
+      <div class="wrap final__inner">
+        <h2>See which jobs actually fit you.</h2>
+        <a class="btn btn--marker btn--lg" href="onboarding.html" data-signed-in-text="Open my dashboard" data-signed-in-href="app.html">Find jobs that fit me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__grid">
+      <p class="logo logo--foot" translate="no">J<span>.</span></p>
+      <ul class="foot__links">
+        <li><a href="legal.html#privacy">Privacy</a></li>
+        <li><a href="legal.html#terms">Terms</a></li>
+        <li><a href="legal.html#refunds">Refunds</a></li>
+      </ul>
+      <p class="foot__copy">© 2026 J. Made in India.</p>
+    </div>
+  </footer>
+
+  <p class="toast" id="toast" role="status" hidden></p>
+
+  <script src="jobs-data.js"></script>
+  <script src="api.js"></script>
+  <script src="landing.js"></script>
+</body>
+</html>

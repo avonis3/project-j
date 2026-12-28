@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F3F4EF">
+  <meta name="robots" content="noindex">
+  <title>J. Your dashboard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318214F'/%3E%3Ctext x='19' y='47' font-family='Arial' font-weight='900' font-size='40' fill='%23F3F4EF'%3EJ%3C/text%3E%3Crect x='42' y='38' width='9' height='9' fill='%23F4E43A'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app page-dash">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav is-scrolled">
+    <div class="wrap nav__inner">
+      <a class="logo" href="index.html" aria-label="J. home" translate="no">J<span>.</span></a>
+      <nav class="dnav" aria-label="Dashboard">
+        <a href="#jobs" data-nav="jobs">Jobs</a>
+        <a href="#applications" data-nav="applications">Applications</a>
+        <a href="#check" data-nav="check">Skills</a>
+        <a href="#profile" data-nav="profile">Profile</a>
+      </nav>
+      <div class="nav__actions">
+        <span class="account__phone" id="accountName"></span>
+        <button type="button" class="btn btn--line btn--sm dash__logout" id="logoutBtn">Log out</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap app__main dash">
+
+    <!-- JOBS -->
+    <section id="view-jobs" class="dview" hidden aria-labelledby="jobsTitle">
+      <div class="dhead">
+        <h1 id="jobsTitle" tabindex="-1">Your matches</h1>
+        <p class="dhead__sub" id="jobsSub"></p>
+      </div>
+      <p class="banner" id="planBanner" hidden></p>
+
+      <div class="jobs__bar">
+        <div class="seg" role="tablist" aria-label="Show jobs">
+          <button type="button" role="tab" id="tab-review" aria-controls="jobPanel" data-filter="review" aria-selected="true">To review <span data-n="review"></span></button>
+          <button type="button" role="tab" id="tab-approved" aria-controls="jobPanel" data-filter="approved" aria-selected="false" tabindex="-1">Approved <span data-n="approved"></span></button>
+          <button type="button" role="tab" id="tab-skipped" aria-controls="jobPanel" data-filter="skipped" aria-selected="false" tabindex="-1">Skipped <span data-n="skipped"></span></button>
+        </div>
+        <button type="button" class="btn btn--ink btn--sm" id="approveAll" hidden>Approve all</button>
+      </div>
+
+      <div id="jobsLoading" class="skeleton" aria-live="polite"><span class="visually-hidden">Loading your matches…</span><div></div><div></div><div></div></div>
+      <div id="jobsError" hidden>
+        <p class="empty">We couldn’t load your matches. Check your internet and try again.</p>
+        <button type="button" class="btn btn--ink" id="jobsRetry">Try again</button>
+      </div>
+      <div id="jobPanel" role="tabpanel" aria-labelledby="tab-review">
+        <ul class="jobs" id="jobList" aria-label="Jobs"></ul>
+        <div id="jobsEmpty" class="empty" hidden></div>
+        <div id="lockedBlock" class="lockedblock" hidden></div>
+      </div>
+
+      <details class="skipped" id="skippedBox" hidden>
+        <summary id="skippedSummary"></summary>
+        <p class="flow__note">The main reason we skipped each one:</p>
+        <ul id="skippedList"></ul>
+        <p><a href="onboarding.html#s-review">Change your answers</a> to see different jobs.</p>
+      </details>
+    </section>
+
+    <!-- APPLICATIONS -->
+    <section id="view-applications" class="dview" hidden aria-labelledby="appsTitle">
+      <div class="dhead">
+        <h1 id="appsTitle" tabindex="-1">Applications</h1>
+        <p class="dhead__sub">Every application, and what happened next. Tell us when a recruiter gets in touch.</p>
+      </div>
+      <dl class="stats" id="appStats"></dl>
+      <ul class="apps" id="appList"></ul>
+      <div id="appsEmpty" class="empty" hidden></div>
+    </section>
+
+    <!-- SKILLS CHECK -->
+    <section id="view-check" class="dview result" hidden aria-labelledby="checkTitle">
+      <div class="dhead">
+        <h1 id="checkTitle" tabindex="-1">Skills check</h1>
+        <p class="dhead__sub" id="checkSub"></p>
+      </div>
+      <div class="score" id="scoreCard">
+        <div class="score__num"><span id="scoreNum">0</span><span class="score__of" id="scoreOf">/6</span></div>
+        <div class="score__body">
+          <p class="score__label" id="scoreLabel"></p>
+          <div class="score__bar" aria-hidden="true"><span id="scoreBar"></span></div>
+          <p class="score__verdict" id="scoreVerdict"></p>
+        </div>
+      </div>
+      <h2 class="result__h2">3 fixes to make today</h2>
+      <ol class="fixes" id="fixes"></ol>
+
+      <h2 class="result__h2">Your resume</h2>
+      <label class="drop" for="resumeFile" id="drop">
+        <input class="visually-hidden" type="file" id="resumeFile" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" aria-describedby="fileHelp fileErr">
+        <svg class="drop__icon" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M12 16V4m0 0l-5 5m5-5l5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="drop__main" id="dropMain">Choose your resume</span>
+        <span class="drop__help" id="fileHelp">PDF or Word, up to 5&nbsp;MB</span>
+      </label>
+      <p class="field__err" id="fileErr" aria-live="polite"></p>
+      <p class="field__status" id="fileStatus" aria-live="polite"></p>
+    </section>
+
+    <!-- PROFILE -->
+    <section id="view-profile" class="dview" hidden aria-labelledby="profileTitle">
+      <div class="dhead">
+        <h1 id="profileTitle" tabindex="-1">Profile</h1>
+        <p class="dhead__sub">These answers decide which jobs you see.</p>
+      </div>
+      <dl class="profile" id="profileList"></dl>
+      <a class="btn btn--ink" href="onboarding.html#s-review">Change my answers</a>
+
+      <h2 class="result__h2" id="planTitle" tabindex="-1">Your plan</h2>
+      <p class="plan__now" id="planNow"></p>
+      <div class="upsell__grid" id="planCards">
+        <article class="plan" data-plan-card="assist">
+          <h3>Assist</h3>
+          <p class="plan__price"><span>₹499</span> /month</p>
+          <p class="plan__for">All your matches and 30 tailored resumes a month. You pick each job and we send it.</p>
+          <button type="button" class="btn btn--line" data-choose="assist">Join the Assist list</button>
+        </article>
+        <article class="plan plan--auto" data-plan-card="autopilot">
+          <h3>Autopilot</h3>
+          <p class="plan__price"><span>₹2,499</span> /month</p>
+          <p class="plan__for">Everything in Assist. Approve a whole week of jobs at once, and a person checks each one before we apply.</p>
+          <button type="button" class="btn btn--marker" data-choose="autopilot">Join the Autopilot list</button>
+        </article>
+      </div>
+      <p class="upsell__msg" id="planMsg" role="status"></p>
+
+      <h2 class="result__h2">Account</h2>
+      <dl class="profile" id="accountList"></dl>
+      <div class="account__actions">
+        <button type="button" class="btn btn--line" id="logoutBtn2">Log out</button>
+        <button type="button" class="linkbtn linkbtn--danger" id="deleteBtn">Delete my account</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Job details, apply (Assist) and "resume needed" share this sheet -->
+  <dialog class="auth sheetd" id="sheet" aria-labelledby="sheetTitle">
+    <div class="auth__inner">
+      <button type="button" class="auth__close" data-close aria-label="Close">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      </button>
+      <div id="sheetBody"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastText"></span><button type="button" class="linkbtn toast__btn" id="toastBtn" hidden></button></div>
+
+  <script src="jobs-data.js"></script>
+  <script src="api.js"></script>
+  <script src="auth.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

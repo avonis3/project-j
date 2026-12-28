@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#D3DEFB">
+  <meta name="robots" content="noindex">
+  <title>J. Find my jobs</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23DCE4FC'/%3E%3Ccircle cx='39' cy='18' r='12' fill='%23FA8571'/%3E%3Cpath d='M39 35V46a9.500 9.500 0 0 1-19 0' fill='none' stroke='%23241C4A' stroke-width='7.500' stroke-linecap='round'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add("js");</script>
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-check">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="logo" href="index.html" aria-label="J. home" translate="no"><svg viewBox="0 0 40 60" aria-hidden="true"><circle cx="26" cy="13" r="11.500" fill="#FF8B75"/><path d="M26 28V43a9.500 9.500 0 0 1-19 0" fill="none" stroke="currentColor" stroke-width="7.500" stroke-linecap="round"/></svg></a>
+      <p class="sr" id="phase"></p>
+      <div class="live is-empty"><p><strong id="liveN"></strong> <span id="liveT"></span></p></div>
+      <a class="top__link" href="login.html" id="topLink">Log in</a>
+    </div>
+    <div class="bar" aria-hidden="true"><span id="bar"></span></div>
+  </header>
+
+  <main id="main">
+    <div class="ask start" id="start" hidden></div>
+    <div class="ask" id="ask" hidden>
+      <form class="q" id="q" novalidate>
+        <h1 class="q__title" id="qTitle" tabindex="-1"></h1>
+        <p class="q__why" id="qWhy"></p>
+        <div id="qBody"></div>
+        <p class="sr" id="findMsg" role="status"></p>
+        <p class="err" id="qErr" aria-live="polite"></p>
+        <div class="q__nav">
+          <button type="button" class="btn btn--ghost" id="back">Back</button>
+          <button type="submit" class="btn btn--go" id="next">Continue</button>
+          <button type="button" class="link" id="skip" hidden>Skip</button>
+        </div>
+      </form>
+    </div>
+    <div class="work" id="work" aria-live="polite" hidden></div>
+    <div id="result" hidden></div>
+  </main>
+
+  <script src="jay.js"></script>
+  <script src="jobs-data.js"></script>
+  <script src="match.js"></script>
+  <script src="api.js"></script>
+  <script src="resume.js"></script>
+  <script src="views.js"></script>
+  <script src="auth.js"></script>
+  <script src="onboarding.js"></script>
+</body>
+</html>
