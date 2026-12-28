@@ -99,13 +99,13 @@ A plain public forum usually dies. People stay for **things they can't get anywh
 2. **"Open to better" mode.** Indians switch jobs every 2–3 years. After you're hired, the AI watches quietly and only alerts you when a job is clearly better (for example, +30% pay). The next switch comes back to us.
 3. **Salary and appraisal coach.** "Am I underpaid?" plus help prepping for your raise conversation, built on data from our own users.
 4. **Company insider intel.** Real interview questions and experiences per company, from verified members. This kind of content creates community naturally.
-5. **First 90 days and upskilling** (V2). A short guide to succeeding in the new job, and skill tracks for the *next* role. This is where your curriculum idea fits.
+5. **First 90 days and upskilling** (V2). A short guide to succeeding in the new job, and skill tracks for the *next* role.
 
 **Later business:** recruiters are tired of AI spam and will pay for a **pre-verified, high-quality talent pool**. Once we have one, we can sell to employers too, so we earn from both sides.
 
 ---
 
-## 7. Risks I see, and how to avoid them
+## 7. Risks, and how to avoid them
 
 | Risk | What to do |
 |---|---|
@@ -127,7 +127,7 @@ The single number that matters in V1 is **the % of Autopilot users who get at le
 
 ---
 
-## 9. Decisions we need to make together
+## 9. Open decisions
 
 1. ~~India first, or India + US?~~ **Decided (13 Dec 2026): India first.** Prices in ₹, Indian job sources (company career pages, Indian ATS like Darwinbox and Keka), Indian personas. The tech stays able to work anywhere so the US can come later.
 2. ~~The exact guarantee terms~~ Parked: no guarantee claim for now.

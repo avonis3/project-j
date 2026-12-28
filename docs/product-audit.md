@@ -47,7 +47,7 @@ In the final test runs, people got 13 to 23 questions out of 31.
 3. Share who apply to at least 1 job in 7 days.
 4. HR calls per 10 applications, from what people log. **This is the number that proves the idea.**
 
-## Still open (founder decisions)
+## Still open
 
 - **3 free jobs a week:** right number?
 - **Company name, support contact, GST, Terms, Privacy, Refunds.** Needed before launch.

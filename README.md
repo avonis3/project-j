@@ -57,7 +57,8 @@ Current prices: https://platform.claude.com/docs/en/about-claude/pricing
 | `site/match.js` | Matching rules and the profile score |
 | `site/onboarding.js` | The questions, which change with each answer |
 | `site/dashboard.js` | Jobs, Applied, HR calls, My score and Email |
-| `docs/` | The early product plan and the product audit |
+| `docs/requirements.md` | **Start here.** What we need from the customer, and how each plan works |
+| `docs/` | Also has the early product plan and the product audit |
 | `archive/` | Older versions of the site, kept for reference |
 
 ## Rules we have decided
